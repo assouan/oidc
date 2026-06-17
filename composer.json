@@ -1,0 +1,15 @@
+{
+    "name": "assouan/oidc",
+    "description": "OpenID Connect helpers for the A PHP libraries.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.5",
+        "assouan/oauth": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "A\\": "src/A/"
+        }
+    }
+}
